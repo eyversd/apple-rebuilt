@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="./marca/logo/isotipo.svg" alt="Apple Rebuilt" width="72">
+  <img src="./.github/banner-zh.png" alt="Apple Rebuilt" width="100%">
 </p>
-
-<h1 align="center">Apple，重新构建。</h1>
 
 <p align="center">
   <strong>每一页。每一次滚动。每一个像素。</strong><br>

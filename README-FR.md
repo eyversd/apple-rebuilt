@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="./marca/logo/isotipo.svg" alt="Apple Rebuilt" width="72">
+  <img src="./.github/banner-fr.png" alt="Apple Rebuilt" width="100%">
 </p>
-
-<h1 align="center">Apple. Reconstruit.</h1>
 
 <p align="center">
   <strong>Chaque page. Chaque défilement. Chaque pixel.</strong><br>

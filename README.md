@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="./marca/logo/isotipo.svg" alt="Apple Rebuilt" width="72">
+  <img src="./.github/banner-en.png" alt="Apple Rebuilt" width="100%">
 </p>
-
-<h1 align="center">Apple Rebuilt</h1>
 
 <p align="center">
   A recreation of apple.com written from scratch in React and TypeScript.
