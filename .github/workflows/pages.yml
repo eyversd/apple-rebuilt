@@ -27,8 +27,12 @@ jobs:
       - run: npm run build
         env:
           BASE_PATH: /${{ github.event.repository.name }}/
-      # SPA fallback: GitHub Pages serves 404.html for deep links like /mac
-      - run: cp dist/index.html dist/404.html
+      # One copy per route in App.tsx, so deep links like /mac answer 200; 404.html covers unknown ones
+      - run: |
+          cp dist/index.html dist/404.html
+          grep -oP '<Route path="/\K[^"]+' src/App.tsx | while read -r ruta; do
+            install -D dist/index.html "dist/$ruta.html"
+          done
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
